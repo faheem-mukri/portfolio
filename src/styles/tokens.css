@@ -1,0 +1,35 @@
+:root {
+  /* Core Monochromatic Dark Palette */
+  --bg-primary: #101010;
+  --bg-secondary: #171717;
+  --bg-elevated: #1c1c1c;
+
+  --text-primary: #f2f0eb;
+  --text-secondary: #929292;
+  --text-muted: #666666;
+
+  --border-subtle: #303030;
+  --border-hairline: #232323;
+  --border-strong: #4a4a4a;
+
+  /* Hero Monochromatic Charcoal Gradient */
+  --hero-gradient: radial-gradient(
+      ellipse 85% 65% at 50% 18%,
+      #1b1b1b 0%,
+      rgba(22, 22, 22, 0.72) 48%,
+      transparent 80%
+    ),
+    linear-gradient(180deg, #151515 0%, #101010 60%, #0c0c0c 100%);
+
+  /* Layout & Spacing */
+  --container-max: 1440px;
+  --gutter-desktop: 48px;
+  --gutter-tablet: 32px;
+  --gutter-mobile: 20px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+}
